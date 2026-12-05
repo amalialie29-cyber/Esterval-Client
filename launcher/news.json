@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "news": [
     {
       "id": "news-20261206-012257",
@@ -7,7 +7,7 @@
       "description": "хехеххехехехех\r\n\r\nхихихиххихихихихихих\r\n\r\nххееххехехехех\r\n\r\nхаххахахахаххаха",
       "image": "images/news/news-20261206-012257.png",
       "date": "2026-12-06",
-      "enabled": false
+      "enabled": true
     }
   ]
 }
