@@ -1,5 +1,5 @@
 name = "Esterval"
-version = "2026.10.03.15"
+version = "2026.10.03.16"
 minecraft-version = "1.21.1"
 
 [[files]]
@@ -13671,4 +13671,11 @@ url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/
 hash = "9f0702cd8fc2bb5b441d15f618870b481e4459b732c6c5a9683e8176fef1de53"
 hash-format = "sha256"
 size = 559818
+side = "client"
+[[files]]
+file = "mods/Jade-1.21.1-Fabric-15.10.6.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/Jade-1.21.1-Fabric-15.10.6.jar"
+hash = "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a"
+hash-format = "sha256"
+size = 740746
 side = "client"
