@@ -1,5 +1,5 @@
 name = "Esterval"
-version = "2026.10.03.16"
+version = "2026.10.03.17"
 minecraft-version = "1.21.1"
 
 [[files]]
@@ -13678,4 +13678,11 @@ url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/
 hash = "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a"
 hash-format = "sha256"
 size = 740746
+side = "client"
+[[files]]
+file = "mods/vitraux-0.2.14b.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/vitraux-0.2.14b.jar"
+hash = "de50cbbf7be8e31d2c75646b2588e2ddbf9ab7fd2c97a080d37fefc15e09905e"
+hash-format = "sha256"
+size = 290754
 side = "client"
