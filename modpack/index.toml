@@ -1,5 +1,5 @@
 name = "Esterval"
-version = "2026.10.03.17"
+version = "2026.10.03.18"
 minecraft-version = "1.21.1"
 
 [[files]]
@@ -13685,4 +13685,27 @@ url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/
 hash = "de50cbbf7be8e31d2c75646b2588e2ddbf9ab7fd2c97a080d37fefc15e09905e"
 hash-format = "sha256"
 size = 290754
+side = "client"
+[[files]]
+file = "mods/bulletin-board-1.2.1-1.21.1.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/bulletin-board-1.2.1-1.21.1.jar"
+hash = "1664161d931d6288c857285f313716b7e808e83f10cab296bf577c780f8033c3"
+hash-format = "sha256"
+size = 168123
+side = "client"
+
+[[files]]
+file = "mods/SereneSeasons-fabric-1.21.1-10.1.0.9.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/SereneSeasons-fabric-1.21.1-10.1.0.9.jar"
+hash = "66ea772b78eb700801fa80e9e090a320f3a1ed38f4899ce237d9481e324aa1b8"
+hash-format = "sha256"
+size = 389904
+side = "client"
+
+[[files]]
+file = "mods/GlitchCore-fabric-1.21.1-2.1.0.2.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/GlitchCore-fabric-1.21.1-2.1.0.2.jar"
+hash = "9eb2eff5bec5e2084aa272522058001008c83e994babe4e31f9f87e92e21d986"
+hash-format = "sha256"
+size = 329237
 side = "client"
