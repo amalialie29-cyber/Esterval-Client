@@ -1,5 +1,5 @@
 name = "Esterval"
-version = "2026.10.03.14"
+version = "2026.10.03.15"
 minecraft-version = "1.21.1"
 
 [[files]]
@@ -13664,4 +13664,11 @@ url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/
 hash = "06bf4ff96b3f564fdd9a4411f6b753526601c655a2d68a65b73473570e2e1423"
 hash-format = "sha256"
 size = 1188367
+side = "client"
+[[files]]
+file = "mods/betterbees-1.6.0-fabric-1.21.1.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/betterbees-1.6.0-fabric-1.21.1.jar"
+hash = "9f0702cd8fc2bb5b441d15f618870b481e4459b732c6c5a9683e8176fef1de53"
+hash-format = "sha256"
+size = 559818
 side = "client"
