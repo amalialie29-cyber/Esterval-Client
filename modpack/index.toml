@@ -1,5 +1,5 @@
 name = "Esterval"
-version = "2026.10.03.13"
+version = "2026.10.03.14"
 minecraft-version = "1.21.1"
 
 [[files]]
@@ -13648,4 +13648,20 @@ url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/
 hash = "0201dbc71e8b61341d1987e305389a40f1baae0b6850b2def01f322efab76fce"
 hash-format = "sha256"
 size = 90743
+side = "client"
+
+[[files]]
+file = "mods/Actual-Fishing-1.21.1-1.1-Fabric.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/Actual-Fishing-1.21.1-1.1-Fabric.jar"
+hash = "c7f509b1f531d7dd2402872fbf64a6e100ef121f37cc55f2909369c436a113c7"
+hash-format = "sha256"
+size = 66574
+side = "client"
+
+[[files]]
+file = "mods/UnionLib-1.21.1-13.3-Fabric.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/UnionLib-1.21.1-13.3-Fabric.jar"
+hash = "06bf4ff96b3f564fdd9a4411f6b753526601c655a2d68a65b73473570e2e1423"
+hash-format = "sha256"
+size = 1188367
 side = "client"
