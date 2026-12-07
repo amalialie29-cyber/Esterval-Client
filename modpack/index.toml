@@ -1,5 +1,5 @@
 name = "Esterval"
-version = "2026.10.03.19"
+version = "2026.10.03.20"
 minecraft-version = "1.21.1"
 
 [[files]]
@@ -13707,4 +13707,19 @@ url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/
 hash = "9eb2eff5bec5e2084aa272522058001008c83e994babe4e31f9f87e92e21d986"
 hash-format = "sha256"
 size = 329237
+side = "client"
+[[files]]
+file = "mods/easy_npc-fabric-1.21.1-7.22.2.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/easy_npc-fabric-1.21.1-7.22.2.jar"
+hash = "b5745f95f811cca4bdde1c3d40c7f84311e62673874d5925a067636d6becc76d"
+hash-format = "sha256"
+size = 3188494
+side = "client"
+
+[[files]]
+file = "mods/easy_npc_config_ui-fabric-1.21.1-7.22.2.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/easy_npc_config_ui-fabric-1.21.1-7.22.2.jar"
+hash = "dfaeeb5b466b2f81be95413525068d602a6bb14c4cc02baad969f7ca9a9f53b8"
+hash-format = "sha256"
+size = 1043080
 side = "client"
