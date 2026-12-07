@@ -13769,3 +13769,11 @@ hash = "9ca3fb92cb4358278b8f49ca8f06564f729e7a0561d11163d26f86796c865070"
 hash-format = "sha256"
 size = 2291
 side = "client"
+
+[[files]]
+file = "mods/simplelocks-fabric-1.0.0-mc1.21.1.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/simplelocks-fabric-1.0.0-mc1.21.1.jar"
+hash = "2d85eb1a57bd0f43b18e3d9c6ed2d4862a81f39af943ec72183001e6c8d109ef"
+hash-format = "sha256"
+size = 132972
+side = "client"
