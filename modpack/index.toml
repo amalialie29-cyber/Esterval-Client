@@ -1,5 +1,5 @@
 name = "Esterval"
-version = "2026.10.03.20"
+version = "2026.10.03.21"
 minecraft-version = "1.21.1"
 
 [[files]]
@@ -225,6 +225,7 @@ hash = "533b3bae45cd9e9c7e9488d7b4c9a19b58ee27c4b280793b33edc3d5efec6ee7"
 hash-format = "sha256"
 size = 147354
 side = "client"
+
 [[files]]
 file = "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
 url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
@@ -13664,6 +13665,7 @@ hash = "06bf4ff96b3f564fdd9a4411f6b753526601c655a2d68a65b73473570e2e1423"
 hash-format = "sha256"
 size = 1188367
 side = "client"
+
 [[files]]
 file = "mods/betterbees-1.6.0-fabric-1.21.1.jar"
 url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/betterbees-1.6.0-fabric-1.21.1.jar"
@@ -13671,6 +13673,7 @@ hash = "9f0702cd8fc2bb5b441d15f618870b481e4459b732c6c5a9683e8176fef1de53"
 hash-format = "sha256"
 size = 559818
 side = "client"
+
 [[files]]
 file = "mods/Jade-1.21.1-Fabric-15.10.6.jar"
 url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/Jade-1.21.1-Fabric-15.10.6.jar"
@@ -13678,6 +13681,7 @@ hash = "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a"
 hash-format = "sha256"
 size = 740746
 side = "client"
+
 [[files]]
 file = "mods/vitraux-0.2.14b.jar"
 url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/vitraux-0.2.14b.jar"
@@ -13685,6 +13689,7 @@ hash = "de50cbbf7be8e31d2c75646b2588e2ddbf9ab7fd2c97a080d37fefc15e09905e"
 hash-format = "sha256"
 size = 290754
 side = "client"
+
 [[files]]
 file = "mods/bulletin-board-1.2.1-1.21.1.jar"
 url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/bulletin-board-1.2.1-1.21.1.jar"
@@ -13708,6 +13713,7 @@ hash = "9eb2eff5bec5e2084aa272522058001008c83e994babe4e31f9f87e92e21d986"
 hash-format = "sha256"
 size = 329237
 side = "client"
+
 [[files]]
 file = "mods/easy_npc-fabric-1.21.1-7.22.2.jar"
 url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/easy_npc-fabric-1.21.1-7.22.2.jar"
@@ -13722,4 +13728,44 @@ url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/
 hash = "dfaeeb5b466b2f81be95413525068d602a6bb14c4cc02baad969f7ca9a9f53b8"
 hash-format = "sha256"
 size = 1043080
+side = "client"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/char.png"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/config/easy_npc/skin/humanoid/char.png"
+hash = "f9a972c46f6aed5e26a2afb245390c042c8c61807b0d1ab48a977fe5cba8e635"
+hash-format = "sha256"
+size = 4149
+side = "client"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/char-1.png"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/config/easy_npc/skin/humanoid/char-1.png"
+hash = "f4acef5b3f35a7a1bbc1333872540910e21a61cb3e1d135925f2a847622c556e"
+hash-format = "sha256"
+size = 2810
+side = "client"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/char-2.png"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/config/easy_npc/skin/humanoid/char-2.png"
+hash = "4a240d70d32a5c937083276f050eaa685a97f170737a6826549b852de85753e6"
+hash-format = "sha256"
+size = 5483
+side = "client"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/char-3.png"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/config/easy_npc/skin/humanoid/char-3.png"
+hash = "77e4e765ce3cf134f0fd524cf470e3ad51609e5ce1e18c60272265f56a67df53"
+hash-format = "sha256"
+size = 3035
+side = "client"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/char-4.png"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/config/easy_npc/skin/humanoid/char-4.png"
+hash = "9ca3fb92cb4358278b8f49ca8f06564f729e7a0561d11163d26f86796c865070"
+hash-format = "sha256"
+size = 2291
 side = "client"
