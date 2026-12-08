@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "branding": {
     "tagline": "Minecraft 1.21.1 Fabric",
     "serverName": "ESTERVAL RP"
@@ -25,7 +25,7 @@
   "servers": [
     {
       "name": "ESTERVAL RP",
-      "address": "213.152.43.16",
+      "address": "148.253.208.16",
       "port": 25692
     },
     {
