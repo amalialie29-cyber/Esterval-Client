@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "news": [
     {
       "id": "news-20261208-191418",
@@ -7,7 +7,7 @@
       "description": "Окак",
       "image": "images/news/news-20261208-191418.png",
       "date": "2026-12-08",
-      "enabled": true,
+      "enabled": false,
       "body": [
         {
           "type": "text",
