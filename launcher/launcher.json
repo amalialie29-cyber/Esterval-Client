@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "branding": {
     "tagline": "Minecraft 1.21.1 Fabric",
     "serverName": "ESTERVAL RP"
@@ -15,7 +15,7 @@
   "newsPath": "launcher/news.json",
   "rulesPath": "launcher/rules.json",
   "activeThemePath": "launcher/theme.json",
-  "serverAddress": "213.152.43.16",
+  "serverAddress": "148.253.208.16",
   "serverPort": 25692,
   "launcherVersion": "1.0.5",
   "launcherDownloadUrl": "https://github.com/amalialie29-cyber/Esterval-Client/releases/download/v1.0.5/EstervalLauncher.exe",
