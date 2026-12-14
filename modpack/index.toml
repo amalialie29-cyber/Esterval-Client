@@ -13777,3 +13777,19 @@ hash = "2d85eb1a57bd0f43b18e3d9c6ed2d4862a81f39af943ec72183001e6c8d109ef"
 hash-format = "sha256"
 size = 132972
 side = "client"
+
+[[files]]
+file = "mods/SimpleBackpack_Fabric-1.21.1-1.6.9.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/SimpleBackpack_Fabric-1.21.1-1.6.9.jar"
+hash = "27d8cf7e5fca15e3d1378912e71c711828e6354691ba0f7392d4d4a01acc0c0f"
+hash-format = "sha256"
+size = 116878
+side = "client"
+
+[[files]]
+file = "mods/esterval-profiles-0.1.0.jar"
+url = "https://raw.githubusercontent.com/amalialie29-cyber/Esterval-Client/main/modpack/mods/esterval-profiles-0.1.0.jar"
+hash = "6f4087c61781a6a62462322310c2ecc661f607962d5cd550d8eb213370e5ced7"
+hash-format = "sha256"
+size = 1313606
+side = "client"
