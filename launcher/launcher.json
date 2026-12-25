@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "branding": {
     "tagline": "Minecraft 1.21.1 Fabric",
     "serverName": "ESTERVAL RP"
@@ -17,10 +17,10 @@
   "activeThemePath": "launcher/theme.json",
   "serverAddress": "148.253.208.16",
   "serverPort": 25692,
-  "launcherVersion": "1.0.11",
-  "launcherDownloadUrl": "https://github.com/amalialie29-cyber/Esterval-Client/releases/download/v1.0.11/EstervalLauncher.exe",
-  "launcherUpdaterUrl": "https://github.com/amalialie29-cyber/Esterval-Client/releases/download/v1.0.11/EstervalLauncherUpdater.exe",
-  "launcherSha256": "5a1a792971408bc85f708a7dc9e59250b56b229436c5337e0ce4161cf3edc427",
+  "launcherVersion": "1.0.14",
+  "launcherDownloadUrl": "https://github.com/amalialie29-cyber/Esterval-Client/releases/download/v1.0.14/EstervalLauncher.exe",
+  "launcherUpdaterUrl": "https://github.com/amalialie29-cyber/Esterval-Client/releases/download/v1.0.14/EstervalLauncherUpdater.exe",
+  "launcherSha256": "50183b85b825fd742a738ffc5a441d661655741e752ab02e4a672177aceb8aff",
   "logoPath": "launcher/logo.png",
   "servers": [
     {
